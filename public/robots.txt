@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://free-case-converter.codama.dev/sitemap.xml
